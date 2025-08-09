@@ -1,0 +1,15 @@
+[20-Apr-2025 15:37:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'quantity' in 'field list' in /home/customer/www/rsoa116.rehan.school/public_html/FoodPanda/add_to_cart.php:20
+Stack trace:
+#0 /home/customer/www/rsoa116.rehan.school/public_html/FoodPanda/add_to_cart.php(20): mysqli->query('INSERT INTO car...')
+#1 {main}
+  thrown in /home/customer/www/rsoa116.rehan.school/public_html/FoodPanda/add_to_cart.php on line 20
+[20-Apr-2025 15:38:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'quantity' in 'field list' in /home/customer/www/rsoa116.rehan.school/public_html/FoodPanda/add_to_cart.php:20
+Stack trace:
+#0 /home/customer/www/rsoa116.rehan.school/public_html/FoodPanda/add_to_cart.php(20): mysqli->query('INSERT INTO car...')
+#1 {main}
+  thrown in /home/customer/www/rsoa116.rehan.school/public_html/FoodPanda/add_to_cart.php on line 20
+[20-Apr-2025 15:42:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'quantity' in 'field list' in /home/customer/www/rsoa116.rehan.school/public_html/FoodPanda/add_to_cart.php:32
+Stack trace:
+#0 /home/customer/www/rsoa116.rehan.school/public_html/FoodPanda/add_to_cart.php(32): mysqli->prepare('INSERT INTO car...')
+#1 {main}
+  thrown in /home/customer/www/rsoa116.rehan.school/public_html/FoodPanda/add_to_cart.php on line 32
